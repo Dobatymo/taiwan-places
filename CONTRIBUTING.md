@@ -17,6 +17,7 @@
   - location (both specific venues and general areas are acceptable, depending on the situation)
   - at least one online source (login required is fine, but the account must be free)
 - Titles:
+  - Separate alternative titles with ` / `. Use `\/` for a literal slash: `## A \/ B (甲 \/ 乙) / Alias (別名) (Taipei City)`.
   - both the English and the Chinese title should be official titles, eg. from the official website, promotional material or ticket websites. Translations (either custom ones, or those which come from websites using machine translation) are acceptable if no official ones can be found. They should be marked with `{ut}` (for unofficial translation) at the end of the title.
   - additional titles can be added in a `aka: ...` field, which should come immediately after the title header
 - Dates:

@@ -15,7 +15,7 @@
 - https://historic-site.chuimouplus.com/historic_site/%E9%90%B5%E9%81%93%E9%83%A8%E9%83%A8%E9%95%B7%E5%AE%BF%E8%88%8D%EF%BD%9C%E6%8E%A2%E7%B4%A2%E5%AE%85%E7%AC%AC%E9%A1%9E%E5%9E%8B%E5%8F%A4%E8%B9%9F%E7%9A%84%E6%B7%B1%E9%81%A0%E6%AD%B7%E5%8F%B2/
 - https://oldhouse.taipei/home/zh-tw/video/628004
 - https://www.tomrookart.com/hiddentaiwan/2016/2/7/beimen-north-gate-area-taipei
-- https://web.archive.org/web/20161112175155/http://news.ltn.com.tw/news/local/paper/518858
+- [自由時報 Liberty Times](https://news.ltn.com.tw/news/local/paper/518858), [Wayback Machine](https://web.archive.org/web/20161112175155/https://news.ltn.com.tw/news/local/paper/518858)
 
 - designated heritage site in 2009. fire in 2011. as of 2026 surrounded by tall fence.
 
@@ -35,6 +35,7 @@
 - [the thief of places](https://thethiefofplaces.wixsite.com/thethiefofplaces/post/03162019)
 - [Pixnet (法拍愛分享)](https://ritahsieh0606.pixnet.net/blog/post/354006205)
 - [Veins of Taipei](https://www.veins-of-taipei.com/2022/09/29/r048/)
+- [Instagram](https://www.instagram.com/p/De6vsOKyypw/)
 
 ## Yuanshan Tunnel (圓山坑道) (Taipei City, Zhongshan District)
 - aka: former Taipei Children's Recreation Center, 圓山舊兒童樂園
@@ -424,6 +425,18 @@
 
 - categories: apartment complex
 
+## Taoyuan County Northern Exhibition Hall (桃園縣 北區綜合展示館) (Dayuan District, Taoyuan City)
+- aka: 桃園市 北區綜合展示館, 大園電通館
+- [Google Maps](https://maps.app.goo.gl/LUSCEef2Bi57NHpQ7)
+- [SpectralCodex](https://spectralcodex.com/dayuan-taoyuan-county-northern-exhibition-hall/)
+- https://www.facebook.com/groups/465488060735196/posts/2096523654298287/
+- [自由時報 Liberty Times](https://news.ltn.com.tw/news/local/paper/620509), [Wayback Machine](https://web.archive.org/web/20261031130341/https://news.ltn.com.tw/news/local/paper/620509)
+- [YouTube (PeiPei Hsieh)](https://www.youtube.com/watch?v=ogB-RfjrJ2U)
+- [Instagram (crain67183)](https://www.instagram.com/p/DB2y75GBORx/)
+- https://github.com/g0v/twbot-data/blob/master/NoUseArchitecture_txt/%E6%A1%83%E5%9C%92%E7%B8%A3%E9%9B%BB%E9%80%9A%E9%A4%A8.txt
+- https://4travel.jp/os_shisetsu/10521154
+- https://mapcarta.com/W526324393
+
 ## Daoxiangcun Hotel (稻香村大酒店) (Taoyuan City, Longtan District)
 - aka: Shimen Daoxiangcun Hotel, Longtan Daoxiangcun Hotel, 桃園稻香村飯店, 石門稻香村大酒店
 - [Google Maps](https://maps.app.goo.gl/MCu9hg1Yy4KP5hTb7)
@@ -449,7 +462,7 @@
 - http://www.renegadewritings.com/2018/11/11/abandoned-hotels-around-shimen-reservoir-part-1/
 - [ELLE Decor](https://www.elledecor.com/life-culture/travel/g45549773/abandoned-hotels/)
 - [Lost Places](https://lostplaces.tw/shimen-sesame-grand-hotel-%e8%8a%9d%e9%ba%bb%e5%a4%a7%e9%85%92%e5%ba%97/)
-- https://www.instagram.com/reels/DbVYAtgp2zr/
+- https://www.instagram.com/p/DbVYAtgp2zr/
 
 - categories: hotel
 
@@ -551,7 +564,7 @@
 - [民視新聞網 FTV News](https://www.ftvnews.com.tw/news/detail/2025319N06M1)
 - [工商時報 Commercial Times](https://www.ctee.com.tw/news/20250316700467-431401)
 - http://www.younglohas.com.tw
-- https://www.instagram.com/reels/DbPlZIgPk4C/
+- https://www.instagram.com/p/DbPlZIgPk4C/
 
 - opened 2007 according to "ctee.com"
 - only partially abandoned. as of 2026 the pools are abandoned, but the top floor seems to be in use.

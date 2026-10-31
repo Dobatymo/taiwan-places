@@ -2860,7 +2860,7 @@
 - style: painting
 - type: exhibition
 
-## Minjian / Photography: Documentary Vision and Its Realist Inflection (民間／攝影：紀實影像的敘事生成)
+## Minjian \/ Photography: Documentary Vision and Its Realist Inflection (民間／攝影：紀實影像的敘事生成) (New Taipei City, Yingge District)
 - 2026-07-18 to 2026-11-15
 - Location: [New Taipei City Art Museum, 3A, 3B, 4B Gallery (新北市美術館, 3A、3B、4B展覽室)](https://maps.app.goo.gl/ckRd9FQxHSpBWSw26)
 - [Official (English)](https://ntcart.museum/en/exhibition_content.aspx?id=H2606003)
