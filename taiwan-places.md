@@ -321,6 +321,15 @@
 - requires 2 hour hike to the beach (and 2 hours back)
 - activities: hiking, swimming
 
+## Wuyanjiao Sea Caves (烏岩角海蝕洞) (Yilan County, Su'ao Township)
+- close by: Wuyanjiao
+- [Google Maps](https://maps.app.goo.gl/AfdZCdZkZwJb3PGKA)
+- [Tom Rook](https://www.tomrookart.com/hiddentaiwan/2021/6/30/hiking-to-wuyanjiao-cape-yilan)
+- [YT](https://www.youtube.com/watch?v=6q8HnUg0ou8)
+- [IG](https://www.instagram.com/p/DfPZTHmu9tP/)
+- activities: hiking
+- caves
+
 ## New Moon Beach (新月沙灣) (Hsinchu County, Zhubei City)
 - aka: Xinyue Beach, 新月沙灘
 - [Google Maps](https://maps.app.goo.gl/gvK4pNVewPQVpp5X9)

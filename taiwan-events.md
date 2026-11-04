@@ -2861,10 +2861,12 @@
 - type: exhibition
 
 ## Minjian \/ Photography: Documentary Vision and Its Realist Inflection (民間／攝影：紀實影像的敘事生成) (New Taipei City, Yingge District)
+- event_id: wdirZxdeTRMSCyzloZDp
 - 2026-07-18 to 2026-11-15
 - Location: [New Taipei City Art Museum, 3A, 3B, 4B Gallery (新北市美術館, 3A、3B、4B展覽室)](https://maps.app.goo.gl/ckRd9FQxHSpBWSw26)
 - [Official (English)](https://ntcart.museum/en/exhibition_content.aspx?id=H2606003)
 - [Official (Chinese)](https://ntcart.museum/exhibition_content.aspx?id=H2606003)
+- https://newtaipei.travel/zh-tw/calendar/detail/3944
 - Curator (策展人): CHANG Shih-lun (張世倫)
 - type: photography group exhibition
 
@@ -3472,9 +3474,21 @@
 - [Official (English)](https://english.1839cg.com/archives/6224)
 - [Official (Chinese)](https://www.1839cg.com/archives/8534)
 - [Art Emperor 非池中](https://artemperor.tw/tidbits/20447)
+- [DM](https://www.1839cg.com/wp-content/uploads/2026/09/Vincent-Yu_DM_design_web-1900x1000-1-1280x674.jpg)
 - Artist (藝術家): Vincent YU (余偉建)
 - Curator (策展人): Edward, I-Chien CHIU (邱奕堅)
 - admission: free
+- type: photography solo exhibition (攝影個展)
+
+## Layang-Layang Drifts Afar (拉央的風箏已遠去) (Taipei City, Da'an District)
+- event_id: wdiroedu6trsmRPgFXRf
+- 2026-10-17 to 2026-11-28
+- Location (地點): [Lightbox 攝影圖書室](https://maps.app.goo.gl/j2A6xPRw8N5uUe4f6)
+- https://www.lightboxlib.org/curation/364402
+- https://www.lightboxlib.org/newsroom/arts/364405
+- [DM](https://www.lightboxlib.org/sites/default/files/styles/large/public/2026-10/KV-poster-a3-%E5%B0%8F%E6%AA%94-2.jpg)
+- Artist (藝術家): Xhin Toh (卓杜信)
+- Curator (策展人): I-Ying Liu (劉依盈)
 - type: photography solo exhibition (攝影個展)
 
 ## Tianmu Halloween Carnival{ut} (2026天母搞什麼鬼18) (Taipei City, Shilin District)
@@ -3638,9 +3652,22 @@
 - event_id: wdirDtyRGoZXBBEnFE8K
 - 2026-10-30 to 2026-11-02
 - Location: [Taipei World Trade Center, Hall 1 (台北世貿, 一館)](https://maps.app.goo.gl/b8Q9C6XU4rBajsCL7)
-- [Official (English)](https://2026.art-taipei.com/taipei/tw/)
-- [Official (Chinese)](https://2026.art-taipei.com/taipei/en/)
+- [Official (English)](https://2026.art-taipei.com/taipei/en/)
+- [Official (Chinese)](https://2026.art-taipei.com/taipei/tw/)
 - type: exhibition
+
+## 2026 New Taipei City Exhibition (2026新北城市展) (New Taipei City, Sanchong District)
+- event_id: wdirV5DrMfjzQJ84Z9lw
+- aka: New Taipei Band: Composing the Future Together, New Taipei Band：共奏未來
+- 2026-10-30 to 2026-12-27
+- Location: [Sanchong Anxin Center (三重安芯中心)](https://maps.app.goo.gl/h6iAWkUc5jEtuTYw5)
+- [Official (English)](https://newtaipeiband.tw/index-en.html)
+- [Official (Chinese)](https://newtaipeiband.tw/index.html)
+- https://newtaipei.travel/zh-tw/calendar/detail/4083
+- [DB](https://newtaipeiband.tw/assets/home-banner-20261020.jpg)
+- [IG](https://www.instagram.com/p/DfJQ-w_T2Mi/)
+- Organizer (主辦單位): New Taipei City Government (新北市政府)
+- audience: family
 
 ## 2026 Ximending Halloween "Little Ghost's Night Dream" (2026西門萬聖 【小鬼夢夜】) (Taipei City, Wanhua District)
 - event_id: wdirtYrwjKOpQR-wSDJ0
@@ -3740,6 +3767,15 @@
 - description: Under the theme "Night ka shi," the free citywide arts night uses visual art, performance, and participatory work to explore how nakashi street-music culture is translated and sustained in contemporary urban life.
 - type: contemporary art, festival, public art, public performance
 
+## ADRIFT (離岸) (Taipei City, Da'an District)
+- event_id: wdirt9I2dVJOo9S1JrXZ
+- 2026-10-31 to 2026-11-28
+- Location (展覽地點): [E.FOTO 台沖 (台灣沖印網)](https://maps.app.goo.gl/8hrEurPQhhSLHrz37)
+- [IG](https://www.instagram.com/p/Dcvjay3BG7J/)
+- Artist (藝術家): Ethan LIN (林亦森)
+- Curator (策展人): Mai (麥麥)
+- type: photography exhibition
+
 ## seeing sound, hearing time (觀音．聽時) (Taipei City, Zhongshan District)
 - event_id: wdirMxoNNBEaDGtcO6tX
 - 2026-10-31 to 2027-03-14
@@ -3747,6 +3783,7 @@
 - [Official (English)](https://www.tfam.museum/Exhibition/Exhibition_Special.aspx?id=817&ddlLang=en-us)
 - [Official (Chinese)](https://www.tfam.museum/Exhibition/Exhibition_Special.aspx?id=817&ddlLang=zh-tw)
 - [OPENTIX](https://www.opentix.life/event/2105469201195143168)
+- [DM](https://www.tfam.museum/File/Exhibition/Main/817/2026100114012167570951.jpg)
 - https://arttaiwan.com/blogs/on-view/on-view-tfam-ryuichi-sakamoto
 - Artist: Ryuichi Sakamoto (坂本龍一)
 - description: Seven large-scale installations and selected archives survey Sakamoto's work since the 2000s across sound, moving image, digital technology, environmental thought, performance, and virtual reality.
@@ -3768,9 +3805,10 @@
 - 2026-11-07 to 2026-12-12
 - Location: [WhiteCrow78 (晗光行)](https://maps.app.goo.gl/NsEb47SYhmrs231j6)
 - [Facebook](https://www.facebook.com/WhiteCrow78/posts/1417835803857139)
+- [FB](https://www.facebook.com/1IMAGEART/posts/1711117670575070)
 - [Instagram](https://www.instagram.com/p/Dewq2ZZptFo/)
 - [Instagram](https://www.instagram.com/leonnephotos/)
-- Artist (藝術家): Leonne Chen (陳麗文)
+- Artist (藝術家): Leonne CHEN (陳麗文)
 - Curator (策展人): HSU Chun-Yi (許鈞宜)
 - type: photography solo exhibition (攝影個展)
 
