@@ -1637,7 +1637,7 @@
 - https://www.instagram.com/p/DWwFPlugWlD/
 - https://www.facebook.com/61564571597326/posts/122203649726485719/
 - https://www.shoppingdesign.com.tw/post/view/13385
-- https://www.marieclaire.com.tw/lifestyle/art/93053
+- [marie claire](https://www.marieclaire.com.tw/lifestyle/art/93053)
 - Co-organizer (共同主辦單位): COEXIST 共凝文化, Sesame Street
 - type: exhibition
 
@@ -3819,6 +3819,15 @@
 - https://www.ctrun.com.tw/Activity?EventMain_ID=324
 - https://www.instagram.com/p/DX9Dj3KgP-Z/
 - type: sports
+
+## TOMICA & PLARAIL Traffic Festival (TOMICA & PLARAIL 交通慶典) (Taipei City, Zhongzheng District)
+- 2026-12-17 to 2027-03-01
+- Location: [Chiang Kai-shek Memorial Hall, Exhibition Hall 1 (中正紀念堂, 1展廳)](https://maps.app.goo.gl/dxcFSNhUSqnPW73F9)
+- [klook](https://www.klook.com/activity/157475-tomica-taipei/)
+- https://tour.ibon.com.tw/event/6aabacd66f5e8a02fffd76d9
+- [marie claire](https://www.marieclaire.com.tw/lifestyle/whats-hot/97122)
+- https://www.threads.com/@hans_lhs/post/Df3arltn1jJ
+- audience: family
 
 ## NieR:Orchestra Concert 12026 [YoRHa] () (Taipei City, Xinyi District)
 - event_id: wdirI9CBSd8m89bU5W63
