@@ -3790,6 +3790,20 @@
 - style: sound-art, new-media installations
 - type: art exhibition
 
+## "SPHERES" VR Showcase (《SPHERES》 VR展映) (Taichung City, West District)
+- 2026-11-01 to 2026-11-30, 2026-11-21 10:30 (Lecture)
+- Location: [National Taiwan Museum of Fine Arts, VR Gallery (國立臺灣美術館, VR藝廊)](https://maps.app.goo.gl/XbK1pFn4wjeyAax48)
+- [Official](https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60180)
+- [Official (Lecture)](https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60179)
+- [IG](https://www.instagram.com/p/DflX89bMn3Y/)
+- [IMDb](https://www.imdb.com/title/tt7918178/)
+- Director: Eliza McNitt
+- Writer: Eliza McNitt
+- Executive Producers: Darren Aronofsky, Ari Handel, Millie Bobby Brown, Joel Newton, David Ganek, Matthew Malek, René Pinnell
+- Organizer (主辦單位): National Taiwan Museum of Fine Arts (國立臺灣美術館)
+- Co-organizers (合辦單位): National Museum of Natural Science (國立自然科學博物館), Taichung Municipal Xiyuan Senior High School (臺中市立西苑高中)
+- type: VR film screening
+
 ## Ellery Presents THE CUT - Fall Edition (Ellery 呈獻 THE CUT－Fall Edition 秋季場) (Kaohsiung City, Qianjin District)
 - program_id: wdiroXBmVELtYBB5KPPO
 - event_id: wdirlW4g753SGGZgTbGC
@@ -3819,6 +3833,62 @@
 - https://www.ctrun.com.tw/Activity?EventMain_ID=324
 - https://www.instagram.com/p/DX9Dj3KgP-Z/
 - type: sports
+
+## 2026 Taiwan Death Fest (2026臺灣死亡音樂節) (Taipei City, Wanhua District)
+- 2026-11-08
+- Location: [Jack's Studio (杰克音樂)](https://maps.app.goo.gl/DunXzSVZfgRscMeq8)
+- [FB](https://www.facebook.com/permalink.php?story_fbid=122227541318349184&id=61560475537518)
+- [IG](https://www.instagram.com/p/DeMdVMIFG6G/)
+- Description: One-day lineup of Taiwanese and international death-metal and related extreme-metal bands.
+- style: extreme metal
+- type: music festival
+
+## Vomitory - In Death Throes Asia Tour 2026 (VOMITORY 台北專場) (Taipei City, Wanhua District)
+- 2026-11-26 19:30
+- Location: [Jack's Studio (杰克音樂)](https://maps.app.goo.gl/DunXzSVZfgRscMeq8)
+- [Agenda Concerts-Metal](https://en.concerts-metal.com/concert_-_Vomitory_-_In_Death_Throes_Asia_Tour_2026-273275.html)
+- [Official](https://www.vomitory.net/tour.php)
+- [IG](https://www.instagram.com/p/Df7TwncNd-3/), [IG](https://www.instagram.com/p/Df97XSyp5JW/)
+- Artist: Vomitory (Q137038)
+- style: metal
+- type: concert
+
+## Spectral Wound - Asia Tour 2026 (Spectral Wound 台北專場) (Taipei City, Wanhua District)
+- 2026-12-04 19:00 to 23:00
+- Location: [Jack's Studio (杰克音樂)](https://maps.app.goo.gl/DunXzSVZfgRscMeq8)
+- [Bad Moon Rising 惡月上昇](https://badmoonrising.oen.tw/events/3KaqwRA75NjG87Q3KkHNpCtZ2UC)
+- [IG](https://www.instagram.com/p/Deok_GiPoSe/)
+- Artist: Spectral Wound (Q127606910)
+- style: metal
+- type: concert
+
+## 2026 G-EIGHT GAME SHOW (2026 G-EIGHT 遊戲展) (Taipei City, Zhongshan District)
+- 2026-12-04 to 2026-12-06
+- Location: [Taipei Expo Park, EXPO Dome (花博公園, 爭艷館)](https://maps.app.goo.gl/2Xyy5SrWhcoi5Nsa9)
+- [Official](https://geight.io/2026-exhibitor-list-venue-map/)
+- [KKTIX](https://capsule1111.kktix.cc/events/2026g-eight)
+- [FB](https://www.facebook.com/geight.fb/posts/963086089617095)
+- description: Indie video game exhibition, hands-on game demos, developer conversations, stage programs, and industry networking.
+- type: trade show (貿易展覽會), video games
+
+## Wen-Pin CHIEN, Daishin Kashimoto & NTSO (NTSO簡文彬，樫本大進與國臺交) (Taipei City, Zhongzheng District)
+- 2026-12-12 14:30
+- Location: [National Concert Hall (國家音樂廳)](https://maps.app.goo.gl/FdewtNX68r6E5XzUA)
+- [Official](https://npac-ntch.org/programs/28848)
+- [OPENTIX](https://www.opentix.life/event/2079139102634627073)
+- [MUSICO](https://www.musico.com.tw/events/ntso%E7%B0%A1%E6%96%87%E5%BD%AC%EF%BC%8C%E6%A8%AB%E6%9C%AC%E5%A4%A7%E9%80%B2%E8%88%87%E5%9C%8B%E8%87%BA%E4%BA%A4/)
+- description: Prokofiev's Second Violin Concerto, Dvorak's Seventh Symphony, and the world premiere of Tsen-Ling Lin's Pisirian.
+- style: classical orchestral
+- type: concert
+
+## A Century of Modern Art - Monet to Matisse: Treasures from the Toledo Museum of Art II (現代藝術百年: 莫內到馬諦斯─托雷多美術館珍藏展 II) (Taipei City, Xinyi District)
+- 2026-12-12 to 2027-04-13
+- Location: [Fubon Art Museum, 1F Water Gallery (富邦美術館, 1樓 水景展廳)](https://maps.app.goo.gl/shxzTdQ42ghFBTxt6)
+- [Official](https://www.fubonartmuseum.org/ExhibitionDetail?PKNO=X008CJZR), [Wayback Machine](https://web.archive.org/web/20261126023051/https://www.fubonartmuseum.org/ExhibitionDetail?PKNO=X008CJZR)
+- https://tickets.udnfunlife.com/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GTP7ME
+- [DM](https://backend.fubonartmuseum.org/Data/FUBON/Images/Exhibition/X008CJZR/PictureKeyVision/AC-%E5%AE%98%E7%B6%B2_desktop_2592x1458px.jpg)
+- description: Fifty-seven works trace developments from Impressionism through modern and abstract art. This is the second Toledo collection exhibition, distinct from the earlier Rembrandt-to-Goya show.
+- type: art exhibition
 
 ## TOMICA & PLARAIL Traffic Festival (TOMICA & PLARAIL 交通慶典) (Taipei City, Zhongzheng District)
 - 2026-12-17 to 2027-03-01
