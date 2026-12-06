@@ -3791,6 +3791,7 @@
 - type: art exhibition
 
 ## "SPHERES" VR Showcase (《SPHERES》 VR展映) (Taichung City, West District)
+- event_id: wdirkRnx6WNBDfHA8WyJ
 - 2026-11-01 to 2026-11-30, 2026-11-21 10:30 (Lecture)
 - Location: [National Taiwan Museum of Fine Arts, VR Gallery (國立臺灣美術館, VR藝廊)](https://maps.app.goo.gl/XbK1pFn4wjeyAax48)
 - [Official](https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60180)
@@ -3826,6 +3827,17 @@
 - Curator (策展人): HSU Chun-Yi (許鈞宜)
 - type: photography solo exhibition (攝影個展)
 
+## Wonder Play: Let Curiosity Roll (想．玩：好奇球之旅) (Taipei City, Shilin District)
+- event_id: wdiryvpRbKS7i6XnwqB8
+- 2026-11-07 to 2027-11-14
+- Location: [National Taiwan Science Education Center, 7th Floor East Special Exhibition Hall (國立臺灣科學教育館, 7樓東側特展區)](https://maps.app.goo.gl/Rsk5wvxmLh1nUjFQ6)
+- [Official (Chinese)](https://www.ntsec.gov.tw/article/detail.aspx?a=6182)
+- [IG](https://www.instagram.com/p/DfgWXaZPKp5/)
+- description: Hands-on mechanical, sound, and light installations. Its ticket also covers the 3F–6F permanent galleries.
+- style: science
+- audience: family, adults
+- type: exhibition
+
 ## ZEPRO RUN: National Half Marathon (2026 ZEPRO RUN全國半程馬拉松) (Hsinchu County, Zhubei City)
 - event_id: wdirN6TS7UTwxGdp-fUX
 - 2026-11-08
@@ -3835,6 +3847,7 @@
 - type: sports
 
 ## 2026 Taiwan Death Fest (2026臺灣死亡音樂節) (Taipei City, Wanhua District)
+- event_id: wdiraZnbYodD4a1kICFu
 - 2026-11-08
 - Location: [Jack's Studio (杰克音樂)](https://maps.app.goo.gl/DunXzSVZfgRscMeq8)
 - [FB](https://www.facebook.com/permalink.php?story_fbid=122227541318349184&id=61560475537518)
@@ -3844,6 +3857,7 @@
 - type: music festival
 
 ## Vomitory - In Death Throes Asia Tour 2026 (VOMITORY 台北專場) (Taipei City, Wanhua District)
+- event_id: wdirJ7Hg7f8eo6nSZ1-9
 - 2026-11-26 19:30
 - Location: [Jack's Studio (杰克音樂)](https://maps.app.goo.gl/DunXzSVZfgRscMeq8)
 - [Agenda Concerts-Metal](https://en.concerts-metal.com/concert_-_Vomitory_-_In_Death_Throes_Asia_Tour_2026-273275.html)
@@ -3854,6 +3868,7 @@
 - type: concert
 
 ## Spectral Wound - Asia Tour 2026 (Spectral Wound 台北專場) (Taipei City, Wanhua District)
+- event_id: wdirRXvFiJac5dh-5E8s
 - 2026-12-04 19:00 to 23:00
 - Location: [Jack's Studio (杰克音樂)](https://maps.app.goo.gl/DunXzSVZfgRscMeq8)
 - [Bad Moon Rising 惡月上昇](https://badmoonrising.oen.tw/events/3KaqwRA75NjG87Q3KkHNpCtZ2UC)
@@ -3863,6 +3878,7 @@
 - type: concert
 
 ## 2026 G-EIGHT GAME SHOW (2026 G-EIGHT 遊戲展) (Taipei City, Zhongshan District)
+- event_id: wdirYnnDApq3EXrYiyos
 - 2026-12-04 to 2026-12-06
 - Location: [Taipei Expo Park, EXPO Dome (花博公園, 爭艷館)](https://maps.app.goo.gl/2Xyy5SrWhcoi5Nsa9)
 - [Official](https://geight.io/2026-exhibitor-list-venue-map/)
@@ -3872,6 +3888,7 @@
 - type: trade show (貿易展覽會), video games
 
 ## Wen-Pin CHIEN, Daishin Kashimoto & NTSO (NTSO簡文彬，樫本大進與國臺交) (Taipei City, Zhongzheng District)
+- event_id: wdirlqRH2an2fhFrRCm4
 - 2026-12-12 14:30
 - Location: [National Concert Hall (國家音樂廳)](https://maps.app.goo.gl/FdewtNX68r6E5XzUA)
 - [Official](https://npac-ntch.org/programs/28848)
@@ -3882,6 +3899,7 @@
 - type: concert
 
 ## A Century of Modern Art - Monet to Matisse: Treasures from the Toledo Museum of Art II (現代藝術百年: 莫內到馬諦斯─托雷多美術館珍藏展 II) (Taipei City, Xinyi District)
+- event_id: wdirvpXM8JrekHKgBzwN
 - 2026-12-12 to 2027-04-13
 - Location: [Fubon Art Museum, 1F Water Gallery (富邦美術館, 1樓 水景展廳)](https://maps.app.goo.gl/shxzTdQ42ghFBTxt6)
 - [Official](https://www.fubonartmuseum.org/ExhibitionDetail?PKNO=X008CJZR), [Wayback Machine](https://web.archive.org/web/20261126023051/https://www.fubonartmuseum.org/ExhibitionDetail?PKNO=X008CJZR)
@@ -3891,6 +3909,7 @@
 - type: art exhibition
 
 ## TOMICA & PLARAIL Traffic Festival (TOMICA & PLARAIL 交通慶典) (Taipei City, Zhongzheng District)
+- event_id: wdirfFlqrWS_b6Q7_mL5
 - 2026-12-17 to 2027-03-01
 - Location: [Chiang Kai-shek Memorial Hall, Exhibition Hall 1 (中正紀念堂, 1展廳)](https://maps.app.goo.gl/dxcFSNhUSqnPW73F9)
 - [klook](https://www.klook.com/activity/157475-tomica-taipei/)
