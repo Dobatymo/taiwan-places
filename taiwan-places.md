@@ -189,18 +189,6 @@
 
 - activities: sightseeing
 
-## Zhuwei Beach (竹圍海水浴場) (Taoyuan City, Dayuan District)
-- aka: Chu-wei Beach
-- close by: Zhuwei Fishing Harbor (竹圍漁港)
-- [Google Maps](https://maps.app.goo.gl/PJnouHt7kATJikNu8)
-- [Wikidata](https://www.wikidata.org/wiki/Q49325388)
-- [Taoyuan: First Stop in Taiwan (Chinese)](https://travel.tycg.gov.tw/zh-tw/travel/attraction/188)
-- [Taoyuan: First Stop in Taiwan (English)](https://travel.tycg.gov.tw/en/travel/attraction/739)
-- https://natsuphil.com/taoyuan/zhuwei-port/
-- https://ksjourney.life/taoyuansea1/
-
-- sand beach
-
 ## Heping Island Park (和平島公園) (Keelung City, Zhongzheng District)
 - [Google Maps](https://maps.app.goo.gl/aDmvfhFsoCad7bFR6)
 - [Wikidata](https://www.wikidata.org/wiki/Q18125656)
@@ -238,6 +226,18 @@
 - annoying life guards
 - no convenience stores
 - close by: Lovers Lake Park (情人湖公園)
+- sand beach
+
+## Zhuwei Beach (竹圍海水浴場) (Taoyuan City, Dayuan District)
+- aka: Chu-wei Beach
+- close by: Zhuwei Fishing Harbor (竹圍漁港)
+- [Google Maps](https://maps.app.goo.gl/PJnouHt7kATJikNu8)
+- [Wikidata](https://www.wikidata.org/wiki/Q49325388)
+- [Taoyuan: First Stop in Taiwan (Chinese)](https://travel.tycg.gov.tw/zh-tw/travel/attraction/188)
+- [Taoyuan: First Stop in Taiwan (English)](https://travel.tycg.gov.tw/en/travel/attraction/739)
+- https://natsuphil.com/taoyuan/zhuwei-port/
+- https://ksjourney.life/taoyuansea1/
+
 - sand beach
 
 ## Neipi Beach (內埤海灘) (Yilan County, Su'ao Township)
@@ -356,6 +356,14 @@
 - [TaiwanObsessed](https://www.taiwanobsessed.com/best-beaches-taiwan/#Qixingtan_Beach_Hualien)
 - https://www.taiwan.net.tw/m1.aspx?sNo=0001124&id=9488
 
+## Mysterious Little Bay (神祕小海灣) (Lienchiang County, Juguang Township)
+- [Google Maps](https://maps.app.goo.gl/BDSwjQV1kmahYAtQ6)
+- [Wikipedia (English)](https://en.wikipedia.org/wiki/Mysterious_Little_Bay)
+- [Wikidata](https://www.wikidata.org/wiki/Q68630636)
+- https://www.matsu-nsa.gov.tw/Attraction-Content.aspx?a=2752&l=1
+- https://www.matsu-nsa.gov.tw/Attraction-Content.aspx?a=2752&l=2
+- https://etravel.matsu.gov.tw/trip/9a4b36cb-0468-4867-8188-c4e7a9603d97
+
 ## Sizihwan Beach (西子灣海水浴場) (Kaohsiung City, Gushan District)
 - aka: Xiziwan Beach
 - [Google Maps](https://maps.app.goo.gl/FKi3CGdsmJqt4XUX9)
@@ -364,6 +372,20 @@
 - https://eng.taiwan.net.tw/m1.aspx?sNo=0002121&id=624
 - [Kaohsiung Travel](https://khh.travel/en/attractions/detail/438/)
 - https://www.travelking.com.tw/eng/tourguide/scenery167.html
+
+## Pengpeng Beach (澎澎灘) (Penghu County, Baisha Township)
+- [Google Maps](https://maps.app.goo.gl/ozjZ85vU5GRMwLbz9)
+- [Wikidata](https://www.wikidata.org/wiki/Q136929848)
+- [TaiwanObsessed](https://www.taiwanobsessed.com/best-beaches-taiwan/#Peng_Peng_Beach_Penghu)
+- https://www.penghu-nsa.gov.tw/english/TravelInformationSceneryDetailC001200.aspx?Cond=aa70983c-9840-4dce-9918-28c90e731406&SortType=1&SearchAdvanced=False&Language=1033
+
+## Aimen Beach (隘門沙灘) (Penghu County, Huxi Township)
+- [Google Maps](https://maps.app.goo.gl/2aTawbHun18zqauB8)
+- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E9%9A%98%E9%96%80%E6%B2%99%E7%81%98)
+- [Wikidata](https://www.wikidata.org/wiki/Q17035241)
+- [TaiwanObsessed](https://www.taiwanobsessed.com/best-beaches-taiwan/#Aimen_Beach_Penghu)
+- https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=A12-00350
+- https://www.penghu-nsa.gov.tw/TravelInformationSceneryDetailC001200.aspx?Cond=b1a218f8-898e-4c93-85f7-e82513cb6fe8&SortType=1&SearchAdvanced=False&Language=1028
 
 ## Kenting Baishawan (墾丁白沙灣) (Pingtung County, Hengchun Township)
 - [Google Maps](https://maps.app.goo.gl/hLNcnrLRWRTpGCKj7)
@@ -391,28 +413,6 @@
 - sand beach
 - toilets available
 - one of the few beaches in Kinmen to allow swimming
-
-## Pengpeng Beach (澎澎灘) (Penghu County, Baisha Township)
-- [Google Maps](https://maps.app.goo.gl/ozjZ85vU5GRMwLbz9)
-- [Wikidata](https://www.wikidata.org/wiki/Q136929848)
-- [TaiwanObsessed](https://www.taiwanobsessed.com/best-beaches-taiwan/#Peng_Peng_Beach_Penghu)
-- https://www.penghu-nsa.gov.tw/english/TravelInformationSceneryDetailC001200.aspx?Cond=aa70983c-9840-4dce-9918-28c90e731406&SortType=1&SearchAdvanced=False&Language=1033
-
-## Aimen Beach (隘門沙灘) (Penghu County, Huxi Township)
-- [Google Maps](https://maps.app.goo.gl/2aTawbHun18zqauB8)
-- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E9%9A%98%E9%96%80%E6%B2%99%E7%81%98)
-- [Wikidata](https://www.wikidata.org/wiki/Q17035241)
-- [TaiwanObsessed](https://www.taiwanobsessed.com/best-beaches-taiwan/#Aimen_Beach_Penghu)
-- https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=A12-00350
-- https://www.penghu-nsa.gov.tw/TravelInformationSceneryDetailC001200.aspx?Cond=b1a218f8-898e-4c93-85f7-e82513cb6fe8&SortType=1&SearchAdvanced=False&Language=1028
-
-## Mysterious Little Bay (神祕小海灣) (Lienchiang County, Juguang Township)
-- [Google Maps](https://maps.app.goo.gl/BDSwjQV1kmahYAtQ6)
-- [Wikipedia (English)](https://en.wikipedia.org/wiki/Mysterious_Little_Bay)
-- [Wikidata](https://www.wikidata.org/wiki/Q68630636)
-- https://www.matsu-nsa.gov.tw/Attraction-Content.aspx?a=2752&l=1
-- https://www.matsu-nsa.gov.tw/Attraction-Content.aspx?a=2752&l=2
-- https://etravel.matsu.gov.tw/trip/9a4b36cb-0468-4867-8188-c4e7a9603d97
 
 # Mountains and Trails
 
@@ -670,6 +670,15 @@
 
 - public transport: very infrequent bus from Sanxia
 
+## Lovers Lake (情人湖) (Keelung City, Anle District)
+- aka: Lovers Lake Circular Trail, 情人湖環湖步道, Lovers Lake Park, 情人湖公園
+- [Google Maps](https://maps.app.goo.gl/ZXdgVSiJbqVtzAgB8)
+- [Wikidata](https://www.wikidata.org/wiki/Q11073258)
+- [WordPress (Hiking/Cycling in Taiwan)](https://bikehiketaipei.wordpress.com/lovers-lake/)
+- https://www.northguan-nsa.gov.tw/user/article.aspx?Lang=2&SNo=04005324
+- [Keelung For A Walk 雨都漫步](https://keelung-for-a-walk.com/attraction/keelung-parks-lovers-lake-park/)
+- [Coco in Taiwan](https://corissajoy.com/lovers-lake-park/)
+
 ## Dadong Mountain (大棟山) (Taoyuan City, Guishan District)
 - [Google Maps](https://maps.app.goo.gl/8PH313tYYByKvH2v9)
 - [Wikidata](https://www.wikidata.org/wiki/Q9920952)
@@ -688,15 +697,6 @@
 - https://eng.taiwan.net.tw/m1.aspx?sNo=0002107&id=R147
 
 - one of Taiwan's "natural protection zones"
-
-## Lovers Lake (情人湖) (Keelung City, Anle District)
-- aka: Lovers Lake Circular Trail, 情人湖環湖步道, Lovers Lake Park, 情人湖公園
-- [Google Maps](https://maps.app.goo.gl/ZXdgVSiJbqVtzAgB8)
-- [Wikidata](https://www.wikidata.org/wiki/Q11073258)
-- [WordPress (Hiking/Cycling in Taiwan)](https://bikehiketaipei.wordpress.com/lovers-lake/)
-- https://www.northguan-nsa.gov.tw/user/article.aspx?Lang=2&SNo=04005324
-- [Keelung For A Walk 雨都漫步](https://keelung-for-a-walk.com/attraction/keelung-parks-lovers-lake-park/)
-- [Coco in Taiwan](https://corissajoy.com/lovers-lake-park/)
 
 ## Sanjiaolun Mountain (三角崙山) / Shengmu Hiking Trail (聖母登山步道) (Yilan County, Jiaoxi Township)
 - aka: Sacred Mother Trail, Saint Marian's Trail, Saint Marian's Hut Hiking Trail, 聖母山莊步道, Matcha Mountain
@@ -729,17 +729,6 @@
 - [Tom Rook](https://www.tomrookart.com/hiddentaiwan/2021/6/30/hiking-to-wuyanjiao-cape-yilan)
 - requires 2 hour hike to the beach (and 2 hours back)
 - activities: hiking, swimming
-
-## Eighteen Peaks Mountain (十八尖山) (Hsinchu City, East District)
-- aka: Shibajianshan
-- [Google Maps (peak)](https://maps.app.goo.gl/4uHpb6JdxHpRvXHR8)
-- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E5%8D%81%E5%85%AB%E5%B0%96%E5%B1%B1)
-- [Wikidata](https://www.wikidata.org/wiki/Q31391471)
-- https://www.samejantravel.tw/small-peaks/26
-- https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=d2b006d0-08b3-48ea-a921-051f36d1e795&module=travel
-- https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=01bf30dc-a14c-452c-926e-80146f3988d8&module=travel
-
-- #026 of Taiwan's 100 minor peaks (台灣小百岳)
 
 ## Feifeng Mountain (飛鳳山) (Hsinchu County, Qionglin Township)
 - [Google Maps (peak)](https://maps.app.goo.gl/gTDkuGGsgiv1qHKp8)
@@ -788,6 +777,17 @@
 - [Hiking Note](https://hiking.biji.co/index.php?q=trail&act=detail&id=243)
 
 - #030 of Taiwan's 100 minor peaks (台灣小百岳)
+
+## Eighteen Peaks Mountain (十八尖山) (Hsinchu City, East District)
+- aka: Shibajianshan
+- [Google Maps (peak)](https://maps.app.goo.gl/4uHpb6JdxHpRvXHR8)
+- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E5%8D%81%E5%85%AB%E5%B0%96%E5%B1%B1)
+- [Wikidata](https://www.wikidata.org/wiki/Q31391471)
+- https://www.samejantravel.tw/small-peaks/26
+- https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=d2b006d0-08b3-48ea-a921-051f36d1e795&module=travel
+- https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=01bf30dc-a14c-452c-926e-80146f3988d8&module=travel
+
+- #026 of Taiwan's 100 minor peaks (台灣小百岳)
 
 ## Huoyan Mountain (火炎山) (Miaoli County, Yuanli Township)
 - aka: Fire Mountain
@@ -1170,7 +1170,6 @@
 - swim cap required
 - changing rooms acceptable
 - categories: swimming pool
-
 
 ## National Taiwan Museum Railway Department Park (國立臺灣博物館鐵道部園區) (Taipei City, Datong District)
 - [Google Maps](https://maps.app.goo.gl/fSynnpAcuQuo2VXDA)
@@ -1631,6 +1630,93 @@
 
 - categories: historical, tunnel, bikeway
 
+## National Museum of Marine Science and Technology (國立海洋科技博物館) (Keelung City, Zhongzheng District)
+- [Google Maps](https://maps.app.goo.gl/2eLHPbg5QhJsxnRx8)
+- [Wikipedia (English)](https://en.wikipedia.org/wiki/National_Museum_of_Marine_Science_and_Technology)
+- [Wikidata](https://www.wikidata.org/wiki/Q8784491)
+- [Official (Chinese)](https://www.nmmst.gov.tw/)
+- [Official (English)](https://www.nmmst.gov.tw/enhtml/)
+- https://eng.taiwan.net.tw/m1.aspx?sNo=0002105&id=A12-00123
+- https://www.northguan-nsa.gov.tw/user/article.aspx?Lang=2&SNo=04005330
+- [kkday](https://www.kkday.com/product/601634)
+
+- categories: museum, aquarium
+
+- public transport: great. direct bus from Taipei. train with transfer in Rueifang from Taipei.
+
+## YM Oceanic Culture and Art Museum (陽明海洋文化藝術館) (Keelung City, Ren'ai District)
+- [Google Maps](https://maps.app.goo.gl/LSHHfE72bp6D27Na8)
+- [Wikipedia (English)](https://en.wikipedia.org/wiki/YM_Oceanic_Culture_and_Art_Museum)
+- [Wikidata](https://www.wikidata.org/wiki/Q13499281)
+- [The Occasional Traveller](https://theoccasionaltraveller.com/keelung-guide/#1915-yangming-oceanic-culture-art-museum-1915-%E9%99%BD%E6%98%8E%E6%B5%B7%E6%B4%8B%E6%96%87%E5%8C%96%E8%97%9D%E8%A1%93%E9%A4%A8)
+- https://eng.taiwan.net.tw/m1.aspx?sNo=0002105&id=A12-00331
+
+- categories: museum
+
+## Zhengbin Fishing Port (正濱漁港) / Zhengbin Fishing Port Colored Houses (正濱漁港彩屋) (Keelung City, Zhongzheng District)
+- aka: 正濱漁港彩色街屋
+- [Google Maps](https://maps.app.goo.gl/b6TxHshbNa5Bmgom6)
+- [Wikipedia (English)](https://en.wikipedia.org/wiki/Zhengbin_Fishing_Port)
+- [Wikidata (Colored Houses)](https://www.wikidata.org/wiki/Q136747059)
+- [Wikidata (Port)](https://www.wikidata.org/wiki/Q100450621)
+- [The Occasional Traveller](https://theoccasionaltraveller.com/keelung-guide/#zhengbin-fishing-port-colourful-houses-%E6%AD%A3%E6%BF%B1%E6%BC%81%E6%B8%AF%E5%BD%A9%E5%B1%8B)
+- https://www.taiwantourbus.com.tw/C/us/view-content/twbus/Chen-Pin-Fishing-Harbor
+- [TaiwanObsessed](https://www.taiwanobsessed.com/zhengbin-fishing-harbor-color-houses/)
+- [Foreigners in Taiwan](https://www.foreignersintaiwan.com/blog/zhengbin-harbor)
+- https://taiwanderers.com/zhengbin-fishing-harbor-keelung-taiwan/
+- https://travel.klcg.gov.tw/en/TourContent.aspx?n=8509&s=724
+- [wanderlog](https://wanderlog.com/place/details/1882912/zhengbin-port-color-houses)
+- [Valerie's Travel Blog](https://valerieblog.tw/keelung-fishing-port/)
+- [Coco in Taiwan](https://corissajoy.com/keelung-zhengbin-fishing-harbor/)
+
+## Baimiweng Fort (白米甕砲台) (Keelung City, Zhongshan District)
+- aka: Holland Castle
+- [Google Maps](https://maps.app.goo.gl/ALxpqKDxGYm5PnnU8)
+- [Wikipedia (English)](https://en.wikipedia.org/wiki/Baimiweng_Fort)
+- [Wikidata](https://www.wikidata.org/wiki/Q15923657)
+- https://eng.taiwan.net.tw/m1.aspx?sNo=0002105&id=3509
+- [Foreigners in Taiwan](https://www.foreignersintaiwan.com/blog/baimiweng-fort)
+
+- categories: historic site, fort
+
+## Fairy Cave (仙洞巖) / Xiandongyan Zuisheng Temple (仙洞巖最勝寺) (Keelung City, Zhongshan District)
+- aka: Xiandongyan
+- [Google Maps](https://maps.app.goo.gl/4acbjPvd9GfKAaY8A)
+- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E4%BB%99%E6%B4%9E%E5%B7%96)
+- [Wikipedia (English)](https://en.wikipedia.org/wiki/Xian_Dong_Yan)
+- [Wikidata](https://www.wikidata.org/wiki/Q28416709)
+- [Josh Ellis](https://www.goteamjosh.com/blog/xiandong)
+- [Blogspot (My Life Abroad)](https://polishgirlintaiwan.blogspot.com/2018/11/the-fairy-cave-and-buddhas-hand-cave-of.html)
+- [SpectralCodex](https://spectralcodex.com/keelung-xiandongyan-zuisheng-temple/)
+- https://theericel.blogspot.com/2012/06/0463.html
+
+- categories: temple, cave
+
+## Buddha's Hand Cave (佛手洞) (Keelung City, Zhongshan District)
+- aka: Foshou Cave
+- [Google Maps (A)](https://maps.app.goo.gl/Pk4U7X5fhCD4LKJ79)
+- [Google Maps (B)](https://maps.app.goo.gl/shMzqcQBLbV4EqPD9)
+- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E4%BD%9B%E6%89%8B%E6%B4%9E)
+- [Wikidata](https://www.wikidata.org/wiki/Q101419464)
+- [Instagram](https://www.instagram.com/p/DVTTjEck1sZ/)
+- [Josh Ellis](https://www.goteamjosh.com/blog/xiandong)
+- [Blogspot (My Life Abroad)](https://polishgirlintaiwan.blogspot.com/2018/11/the-fairy-cave-and-buddhas-hand-cave-of.html)
+- https://travel.klcg.gov.tw/en/TourContent.aspx?n=8888&s=739
+- [SpectralCodex](https://spectralcodex.com/keelung-buddhas-hand-cave/)
+- https://theericel.blogspot.com/2012/06/0463.html
+
+- categories: sea cave
+
+## Qidu Railway Memorial Park (七堵鐵道紀念公園) / Old Qidu Train Station (舊七堵車站) (Keelung City, Qidu District)
+- [Google Maps (Park)](https://maps.app.goo.gl/9Sb1qs2heH1GttqW8)
+- [Google Maps (Station)](https://maps.app.goo.gl/WkW31P5MemonBoR97)
+- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E4%B8%83%E5%A0%B5%E8%BB%8A%E7%AB%99)
+- [Wikidata (current modern station)](https://www.wikidata.org/wiki/Q3334919)
+- [SpectralCodex](https://spectralcodex.com/qidu-railway-station/)
+- [Josh Ellis](https://www.goteamjosh.com/blog/qidu)
+
+- categories: park, historical building, train station
+
 ## Taoyuan Jingfu Temple (桃園景福宮) (Taoyuan City, Taoyuan District)
 - [Google Maps](https://maps.app.goo.gl/1VLEkKyQfo78RHp1A)
 - [Wikidata](https://www.wikidata.org/wiki/Q11112007)
@@ -1805,93 +1891,6 @@
 
 - categories: temple
 
-## National Museum of Marine Science and Technology (國立海洋科技博物館) (Keelung City, Zhongzheng District)
-- [Google Maps](https://maps.app.goo.gl/2eLHPbg5QhJsxnRx8)
-- [Wikipedia (English)](https://en.wikipedia.org/wiki/National_Museum_of_Marine_Science_and_Technology)
-- [Wikidata](https://www.wikidata.org/wiki/Q8784491)
-- [Official (Chinese)](https://www.nmmst.gov.tw/)
-- [Official (English)](https://www.nmmst.gov.tw/enhtml/)
-- https://eng.taiwan.net.tw/m1.aspx?sNo=0002105&id=A12-00123
-- https://www.northguan-nsa.gov.tw/user/article.aspx?Lang=2&SNo=04005330
-- [kkday](https://www.kkday.com/product/601634)
-
-- categories: museum, aquarium
-
-- public transport: great. direct bus from Taipei. train with transfer in Rueifang from Taipei.
-
-## YM Oceanic Culture and Art Museum (陽明海洋文化藝術館) (Keelung City, Ren'ai District)
-- [Google Maps](https://maps.app.goo.gl/LSHHfE72bp6D27Na8)
-- [Wikipedia (English)](https://en.wikipedia.org/wiki/YM_Oceanic_Culture_and_Art_Museum)
-- [Wikidata](https://www.wikidata.org/wiki/Q13499281)
-- [The Occasional Traveller](https://theoccasionaltraveller.com/keelung-guide/#1915-yangming-oceanic-culture-art-museum-1915-%E9%99%BD%E6%98%8E%E6%B5%B7%E6%B4%8B%E6%96%87%E5%8C%96%E8%97%9D%E8%A1%93%E9%A4%A8)
-- https://eng.taiwan.net.tw/m1.aspx?sNo=0002105&id=A12-00331
-
-- categories: museum
-
-## Zhengbin Fishing Port (正濱漁港) / Zhengbin Fishing Port Colored Houses (正濱漁港彩屋) (Keelung City, Zhongzheng District)
-- aka: 正濱漁港彩色街屋
-- [Google Maps](https://maps.app.goo.gl/b6TxHshbNa5Bmgom6)
-- [Wikipedia (English)](https://en.wikipedia.org/wiki/Zhengbin_Fishing_Port)
-- [Wikidata (Colored Houses)](https://www.wikidata.org/wiki/Q136747059)
-- [Wikidata (Port)](https://www.wikidata.org/wiki/Q100450621)
-- [The Occasional Traveller](https://theoccasionaltraveller.com/keelung-guide/#zhengbin-fishing-port-colourful-houses-%E6%AD%A3%E6%BF%B1%E6%BC%81%E6%B8%AF%E5%BD%A9%E5%B1%8B)
-- https://www.taiwantourbus.com.tw/C/us/view-content/twbus/Chen-Pin-Fishing-Harbor
-- [TaiwanObsessed](https://www.taiwanobsessed.com/zhengbin-fishing-harbor-color-houses/)
-- [Foreigners in Taiwan](https://www.foreignersintaiwan.com/blog/zhengbin-harbor)
-- https://taiwanderers.com/zhengbin-fishing-harbor-keelung-taiwan/
-- https://travel.klcg.gov.tw/en/TourContent.aspx?n=8509&s=724
-- [wanderlog](https://wanderlog.com/place/details/1882912/zhengbin-port-color-houses)
-- [Valerie's Travel Blog](https://valerieblog.tw/keelung-fishing-port/)
-- [Coco in Taiwan](https://corissajoy.com/keelung-zhengbin-fishing-harbor/)
-
-## Baimiweng Fort (白米甕砲台) (Keelung City, Zhongshan District)
-- aka: Holland Castle
-- [Google Maps](https://maps.app.goo.gl/ALxpqKDxGYm5PnnU8)
-- [Wikipedia (English)](https://en.wikipedia.org/wiki/Baimiweng_Fort)
-- [Wikidata](https://www.wikidata.org/wiki/Q15923657)
-- https://eng.taiwan.net.tw/m1.aspx?sNo=0002105&id=3509
-- [Foreigners in Taiwan](https://www.foreignersintaiwan.com/blog/baimiweng-fort)
-
-- categories: historic site, fort
-
-## Fairy Cave (仙洞巖) / Xiandongyan Zuisheng Temple (仙洞巖最勝寺) (Keelung City, Zhongshan District)
-- aka: Xiandongyan
-- [Google Maps](https://maps.app.goo.gl/4acbjPvd9GfKAaY8A)
-- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E4%BB%99%E6%B4%9E%E5%B7%96)
-- [Wikipedia (English)](https://en.wikipedia.org/wiki/Xian_Dong_Yan)
-- [Wikidata](https://www.wikidata.org/wiki/Q28416709)
-- [Josh Ellis](https://www.goteamjosh.com/blog/xiandong)
-- [Blogspot (My Life Abroad)](https://polishgirlintaiwan.blogspot.com/2018/11/the-fairy-cave-and-buddhas-hand-cave-of.html)
-- [SpectralCodex](https://spectralcodex.com/keelung-xiandongyan-zuisheng-temple/)
-- https://theericel.blogspot.com/2012/06/0463.html
-
-- categories: temple, cave
-
-## Buddha's Hand Cave (佛手洞) (Keelung City, Zhongshan District)
-- aka: Foshou Cave
-- [Google Maps (A)](https://maps.app.goo.gl/Pk4U7X5fhCD4LKJ79)
-- [Google Maps (B)](https://maps.app.goo.gl/shMzqcQBLbV4EqPD9)
-- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E4%BD%9B%E6%89%8B%E6%B4%9E)
-- [Wikidata](https://www.wikidata.org/wiki/Q101419464)
-- [Instagram](https://www.instagram.com/p/DVTTjEck1sZ/)
-- [Josh Ellis](https://www.goteamjosh.com/blog/xiandong)
-- [Blogspot (My Life Abroad)](https://polishgirlintaiwan.blogspot.com/2018/11/the-fairy-cave-and-buddhas-hand-cave-of.html)
-- https://travel.klcg.gov.tw/en/TourContent.aspx?n=8888&s=739
-- [SpectralCodex](https://spectralcodex.com/keelung-buddhas-hand-cave/)
-- https://theericel.blogspot.com/2012/06/0463.html
-
-- categories: sea cave
-
-## Qidu Railway Memorial Park (七堵鐵道紀念公園) / Old Qidu Train Station (舊七堵車站) (Keelung City, Qidu District)
-- [Google Maps (Park)](https://maps.app.goo.gl/9Sb1qs2heH1GttqW8)
-- [Google Maps (Station)](https://maps.app.goo.gl/WkW31P5MemonBoR97)
-- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E4%B8%83%E5%A0%B5%E8%BB%8A%E7%AB%99)
-- [Wikidata (current modern station)](https://www.wikidata.org/wiki/Q3334919)
-- [SpectralCodex](https://spectralcodex.com/qidu-railway-station/)
-- [Josh Ellis](https://www.goteamjosh.com/blog/qidu)
-
-- categories: park, historical building, train station
-
 ## Dongshan River Water Park (冬山河親水公園) (Yilan County, Wujie Township)
 - [Google Maps](https://maps.app.goo.gl/FYFGMpDBfz5wxNvc8)
 - [Wikipedia (English)](https://en.wikipedia.org/wiki/Dongshan_River_Water_Park)
@@ -2006,6 +2005,14 @@
 
 - categories: old street
 
+## New Tile House Hakka Cultural District (新瓦屋客家文化保存區) (Hsinchu County, Zhubei City)
+- aka: Hsinwawu Hakka Culture Conservation Area
+- [Google Maps](https://maps.app.goo.gl/ZQ7b2HfPzVziQQGB7)
+- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E6%96%B0%E7%93%A6%E5%B1%8B%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E4%BF%9D%E5%AD%98%E5%8D%80)
+- [Wikidata](https://www.wikidata.org/wiki/Q120499232)
+- [SpectralCodex](https://spectralcodex.com/zhubei-xinwawu-hakka-cultural-district/)
+- https://www.hchcc.gov.tw/Tw/ArtMuseum/Detail?filter=ebc0a96c-8c36-4a9c-a922-1cebed00f385&id=311848cc-0e44-4bb2-9c59-186ad9510d34
+
 ## Hsinchu Prison Martial Arts Hall (新竹少年刑務所演武場) (Hsinchu City, North District)
 - aka: 新竹演武場
 - [Google Maps](https://maps.app.goo.gl/iePLR9d7oazZCbz97)
@@ -2073,14 +2080,6 @@
 - [Facebook](https://www.facebook.com/ImageMuseumofHsinchuCity)
 - [Orphaned Nation](https://www.orphanednation.com/hsinchu-image-museum-%e6%96%b0%e7%ab%b9%e5%b8%82%e6%96%87%e5%8c%96%e5%b1%80%e5%bd%b1%e5%83%8f%e5%8d%9a%e7%89%a9%e9%a4%a8/)
 
-## New Tile House Hakka Cultural District (新瓦屋客家文化保存區) (Hsinchu County, Zhubei City)
-- aka: Hsinwawu Hakka Culture Conservation Area
-- [Google Maps](https://maps.app.goo.gl/ZQ7b2HfPzVziQQGB7)
-- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E6%96%B0%E7%93%A6%E5%B1%8B%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E4%BF%9D%E5%AD%98%E5%8D%80)
-- [Wikidata](https://www.wikidata.org/wiki/Q120499232)
-- [SpectralCodex](https://spectralcodex.com/zhubei-xinwawu-hakka-cultural-district/)
-- https://www.hchcc.gov.tw/Tw/ArtMuseum/Detail?filter=ebc0a96c-8c36-4a9c-a922-1cebed00f385&id=311848cc-0e44-4bb2-9c59-186ad9510d34
-
 ## Qiumao Garden (秋茂園) (Miaoli County, Tongxiao Township)
 - [Google Maps](https://maps.app.goo.gl/scHJGbNT2gwrPKVv9)
 - [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E7%A7%8B%E8%8C%82%E5%9C%92)
@@ -2107,26 +2106,6 @@
 ## Lihpao Mala Bay (馬拉灣) (Taichung City, Houli District)
 - part of: Lihpao Land (麗寶樂園度假區)
 - [Google Maps](https://maps.app.goo.gl/6eNbuVof6ujtyyny8)
-
-## Janfusun Fancyworld (劍湖山世界) (Yunlin County, Gukeng Township)
-- [Google Maps](https://maps.app.goo.gl/d1pxXn3fLtXiH1L19)
-- [Wikipedia (English)](https://en.wikipedia.org/wiki/Janfusun_Fancyworld)
-- [Wikidata](https://www.wikidata.org/wiki/Q3161941)
-- [Official](https://www.janfusun.com.tw/)
-- [Roller Coaster Traveller](https://rollercoastertraveller.com/janfusun-fancyworld/)
-
-- categories: amusement park, swimming pool
-- public transport: from Taipei: ok, but takes forever (close to 4 hours, but by car it's still 3 hours). from Taichung good: local train and shuttle bus
-
-## Wunian Qiansui Park (五年千歲公園) (Yunlin County, Baozhong Township)
-- [Google Maps](https://maps.app.goo.gl/DUBuhDBauMsGQCu36)
-- [Wikidata](https://www.wikidata.org/wiki/Q131787156)
-- [Facebook](https://www.facebook.com/profile.php?id=100066170413339)
-- [Taiwan Cultural Memory Bank](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=147909)
-- [小兔小安*旅遊札記](https://bunnyann.tw/goblog-pos-9/)
-- https://cmsdb.culture.tw/place/BF03C684-AE8B-47AF-9F0A-BB316DB49CD0
-
-- categories: park, religion, folklore
 
 ## Qingjing Farm (清境農場) (Nantou County, Ren'ai Township)
 - aka: Cingjing Farm
@@ -2159,6 +2138,26 @@
 - [Trip.com](https://www.baiguomountainexploreparadise.com/)
 
 - categories: theme park, dinosaurs
+
+## Janfusun Fancyworld (劍湖山世界) (Yunlin County, Gukeng Township)
+- [Google Maps](https://maps.app.goo.gl/d1pxXn3fLtXiH1L19)
+- [Wikipedia (English)](https://en.wikipedia.org/wiki/Janfusun_Fancyworld)
+- [Wikidata](https://www.wikidata.org/wiki/Q3161941)
+- [Official](https://www.janfusun.com.tw/)
+- [Roller Coaster Traveller](https://rollercoastertraveller.com/janfusun-fancyworld/)
+
+- categories: amusement park, swimming pool
+- public transport: from Taipei: ok, but takes forever (close to 4 hours, but by car it's still 3 hours). from Taichung good: local train and shuttle bus
+
+## Wunian Qiansui Park (五年千歲公園) (Yunlin County, Baozhong Township)
+- [Google Maps](https://maps.app.goo.gl/DUBuhDBauMsGQCu36)
+- [Wikidata](https://www.wikidata.org/wiki/Q131787156)
+- [Facebook](https://www.facebook.com/profile.php?id=100066170413339)
+- [Taiwan Cultural Memory Bank](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=147909)
+- [小兔小安*旅遊札記](https://bunnyann.tw/goblog-pos-9/)
+- https://cmsdb.culture.tw/place/BF03C684-AE8B-47AF-9F0A-BB316DB49CD0
+
+- categories: park, religion, folklore
 
 ## Chimei Museum (奇美博物館) (Tainan City, Rende District)
 - [Google Maps](https://maps.app.goo.gl/CLkVWR64kcdiVCCTA)
@@ -2673,6 +2672,15 @@
 
 - categories: night market
 
+## Keelung Miaokou Night Market (基隆廟口夜市) (Keelung City, Ren'ai District)
+- [Google Maps](https://maps.app.goo.gl/NfEePMYX6rZqNG1q8)
+- [Wikipedia (English)](https://en.wikipedia.org/wiki/Keelung_Miaokou_Night_Market)
+- [Wikidata](https://www.wikidata.org/wiki/Q10930446)
+- [Nickkembel Travels](https://www.nickkembel.com/miaokou-night-market-keelung/)
+- [The Occasional Traveller](https://theoccasionaltraveller.com/keelung-guide/#miaokou-night-market-%E5%BB%9F%E5%8F%A3%E5%A4%9C%E5%B8%82)
+
+- categories: night market
+
 ## Zhongli Tourist Night Market (中壢觀光夜市) (Taoyuan City, Zhongli District)
 - aka: Zhongli Night Market, 中壢區觀光夜市, Zhongli Xinming Night Market
 - [Google Maps](https://maps.app.goo.gl/277sbMUqNyfmcRF87)
@@ -2692,12 +2700,19 @@
 
 - categories: night market
 
-## Keelung Miaokou Night Market (基隆廟口夜市) (Keelung City, Ren'ai District)
-- [Google Maps](https://maps.app.goo.gl/NfEePMYX6rZqNG1q8)
-- [Wikipedia (English)](https://en.wikipedia.org/wiki/Keelung_Miaokou_Night_Market)
-- [Wikidata](https://www.wikidata.org/wiki/Q10930446)
-- [Nickkembel Travels](https://www.nickkembel.com/miaokou-night-market-keelung/)
-- [The Occasional Traveller](https://theoccasionaltraveller.com/keelung-guide/#miaokou-night-market-%E5%BB%9F%E5%8F%A3%E5%A4%9C%E5%B8%82)
+## Zhubei Night Market (竹北夜市) (Hsinchu County, Zhubei City)
+- [Google Maps](https://maps.app.goo.gl/UesCVi3Bc1kfYpZG9)
+- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E7%AB%B9%E5%8C%97%E5%A4%9C%E5%B8%82)
+- [Wikidata](https://www.wikidata.org/wiki/Q15933328)
+- [Facebook](https://www.facebook.com/zhubeiyesih/)
+
+- categories: night market
+
+## Zhudong Night Market (竹東觀光夜市) (Hsinchu County, Zhudong Township)
+- [Google Maps](https://maps.app.goo.gl/M75d8149sy5ztjBn8)
+- [Facebook](https://www.facebook.com/profile.php?id=61556914331068)
+- [Wikidata](https://www.wikidata.org/wiki/Q138715698)
+- https://zhudong.hsinchu.gov.tw/en/News_Content.aspx?n=2137&s=84801
 
 - categories: night market
 
@@ -2744,22 +2759,6 @@
 - [眼底城事 eyes on place](https://eyesonplace.net/2021/11/12/19055/)
 
 - categories: traditional indoor market
-
-## Zhubei Night Market (竹北夜市) (Hsinchu County, Zhubei City)
-- [Google Maps](https://maps.app.goo.gl/UesCVi3Bc1kfYpZG9)
-- [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E7%AB%B9%E5%8C%97%E5%A4%9C%E5%B8%82)
-- [Wikidata](https://www.wikidata.org/wiki/Q15933328)
-- [Facebook](https://www.facebook.com/zhubeiyesih/)
-
-- categories: night market
-
-## Zhudong Night Market (竹東觀光夜市) (Hsinchu County, Zhudong Township)
-- [Google Maps](https://maps.app.goo.gl/M75d8149sy5ztjBn8)
-- [Facebook](https://www.facebook.com/profile.php?id=61556914331068)
-- [Wikidata](https://www.wikidata.org/wiki/Q138715698)
-- https://zhudong.hsinchu.gov.tw/en/News_Content.aspx?n=2137&s=84801
-
-- categories: night market
 
 ## Liuhe Night Market (六合觀光夜市) (Kaohsiung City, Sinsing District)
 - [Google Maps](https://maps.app.goo.gl/ePvx68xccizmCC13A)
@@ -3241,16 +3240,6 @@
 
 - categories: hot spring
 
-## Taigang Hot Springs (泰崗溫泉) (Hsinchu County, Jianshi Township)
-- aka: 泰崗野溪溫泉
-- [Google Maps](https://maps.app.goo.gl/K2sAgnawouQYT7Gw7)
-- [Wikidata](https://www.wikidata.org/wiki/Q139596046)
-- [Hikingbook](https://hikingbook.net/trails/%E6%B3%B0%E5%B4%97%E6%BA%AB%E6%B3%89%E6%AD%A5%E9%81%93)
-- [HopOut](https://hopout.com.tw/location/hsinchu-taigang-hot-spring)
-- https://www.storm.mg/article/4042211
-
-- categories: camping, hot spring
-
 ## Fanfan Hot Springs (芃芃溫泉) (Yilan County, Datong Township)
 - aka: Pengpeng Hot Springs
 - [Google Maps](https://maps.app.goo.gl/9WaDW33kUQrhGyBb7)
@@ -3269,6 +3258,16 @@
 - https://bimeci.pixnet.net/blog/post/234605568
 - [HopOut](https://hopout.com.tw/location/yilan-qinsghui-hot-spring)
 - [Hiking Note](https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=1994051)
+
+- categories: camping, hot spring
+
+## Taigang Hot Springs (泰崗溫泉) (Hsinchu County, Jianshi Township)
+- aka: 泰崗野溪溫泉
+- [Google Maps](https://maps.app.goo.gl/K2sAgnawouQYT7Gw7)
+- [Wikidata](https://www.wikidata.org/wiki/Q139596046)
+- [Hikingbook](https://hikingbook.net/trails/%E6%B3%B0%E5%B4%97%E6%BA%AB%E6%B3%89%E6%AD%A5%E9%81%93)
+- [HopOut](https://hopout.com.tw/location/hsinchu-taigang-hot-spring)
+- https://www.storm.mg/article/4042211
 
 - categories: camping, hot spring
 
@@ -3556,16 +3555,6 @@
 
 - categories: market, public housing
 
-## Bitan (碧潭) (New Taipei City, Xindian District)
-- aka: Bitan Scenic Area (碧潭風景區)
-- [Google Maps](https://maps.app.goo.gl/1uL4aXV4jHiRCJn88)
-- [Wikipedia (English)](https://en.wikipedia.org/wiki/Bitan)
-- https://eng.taiwan.net.tw/m1.aspx?sNo=0002091&id=2187
-- [New Taipei City Travel (English)](https://newtaipei.travel/en/attractions/detail/111425)
-- [Wikidata](https://www.wikidata.org/wiki/Q101229789)
-
-- categories: touristic area
-
 ## Fanglan (芳蘭) (Taipei City, Da'an District)
 - [Google Maps (芳蘭山莊)](https://maps.app.goo.gl/61bYnHUsoLdVPUQ48)
 
@@ -3611,6 +3600,16 @@
 
 - also: Zhinan Temple (指南宮)
 - Tea plantations, gondola rides
+
+## Bitan (碧潭) (New Taipei City, Xindian District)
+- aka: Bitan Scenic Area (碧潭風景區)
+- [Google Maps](https://maps.app.goo.gl/1uL4aXV4jHiRCJn88)
+- [Wikipedia (English)](https://en.wikipedia.org/wiki/Bitan)
+- https://eng.taiwan.net.tw/m1.aspx?sNo=0002091&id=2187
+- [New Taipei City Travel (English)](https://newtaipei.travel/en/attractions/detail/111425)
+- [Wikidata](https://www.wikidata.org/wiki/Q101229789)
+
+- categories: touristic area
 
 ## Jinguashi (金瓜石) (New Taipei City, Ruifang District)
 - [Wikipedia (English)](https://en.wikipedia.org/wiki/Jinguashi)
@@ -3697,15 +3696,15 @@
 
 # Mysteries
 
-## Weird Butterfly Sculpture (詭異蝴蝶雕塑) (Hsinchu County, Xinpu Township)
-- [Google Maps](https://maps.app.goo.gl/CcvDrfdAuSarooXTA)
-- [Taiwan Travel Map](https://www.taiwantravelmap.com/taiwantravelmap/travel-1873)
-- [ShihTrip／施旅行](https://yingtingshih.com/2020-01-11-2030/)
-- [WordPress (Heresy's Space)](https://kheresy.wordpress.com/2024/12/08/butterfly-with-human-head/)
-
 ## Yeshan Building (葉山樓) (Taoyuan City, Longtan District)
 - aka: Yefabao Strange House (葉發苞怪屋)
 - [Google Maps](https://maps.app.goo.gl/KEcx2KJyaz3kkwTu8)
 - [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E8%91%89%E5%B1%B1%E6%A8%93)
 - [Wikidata](https://www.wikidata.org/wiki/Q17033660)
 - [SpectralCodex](https://spectralcodex.com/longtan-yeshan-building/)
+
+## Weird Butterfly Sculpture (詭異蝴蝶雕塑) (Hsinchu County, Xinpu Township)
+- [Google Maps](https://maps.app.goo.gl/CcvDrfdAuSarooXTA)
+- [Taiwan Travel Map](https://www.taiwantravelmap.com/taiwantravelmap/travel-1873)
+- [ShihTrip／施旅行](https://yingtingshih.com/2020-01-11-2030/)
+- [WordPress (Heresy's Space)](https://kheresy.wordpress.com/2024/12/08/butterfly-with-human-head/)

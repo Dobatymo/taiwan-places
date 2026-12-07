@@ -989,7 +989,7 @@
 - [Blogspot (假文青的廢墟散步)](https://fakeliteraryyouth.blogspot.com/2020/02/20190406.html)
 - [Lost Places](https://lostplaces.tw/cyborg-2025/)
 
-## Former Japanese Navy Fongshan Communication Center (原日本海軍鳳山無線電信所) (Kaohsiung, Fengshan District)
+## Former Japanese Navy Fongshan Communication Center (原日本海軍鳳山無線電信所) (Kaohsiung, Fongshan District)
 - [Google Maps](https://maps.app.goo.gl/e4tTjbtbGRMrnN4n6)
 - [Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E5%8E%9F%E6%97%A5%E6%9C%AC%E6%B5%B7%E8%BB%8D%E9%B3%B3%E5%B1%B1%E7%84%A1%E7%B7%9A%E9%9B%BB%E4%BF%A1%E6%89%80)
 - [Wikipedia (English)](https://en.wikipedia.org/wiki/Former_Japanese_Navy_Fongshan_Communication_Center)
